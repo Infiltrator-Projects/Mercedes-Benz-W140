@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W140](previewimage.png)
 
+## History
+
+At Geneva in 1991 Mercedes-Benz presented an S-Class with an engine it had never previously offered in a series-production passenger car. The **600 SE and 600 SEL** carried a six-litre V12 beneath their broad bonnets. The same engine powered the 600 SEC coupé introduced the following year.
+
+Several details of the W140 reflected the sheer size of the car. Double-glazed side windows helped isolate the cabin from traffic noise. On early saloons, two slender guide rods rose from the rear wings when the driver selected reverse, marking the far corners of the boot. Ultrasonic parking assistance took over in 1995.
+
+The S 600 Coupé introduced Mercedes-Benz’s Electronic Stability Program in 1995. The coupé also went through three naming conventions in one production run. The original 600 SEC became the S 600 Coupé in 1993 and finally the CL 600 in 1996. All three badges appear in this collection.
+
 ## Installation
 
 1. [Download 900000140.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W140/raw/refs/heads/main/production/900000140.zip).
