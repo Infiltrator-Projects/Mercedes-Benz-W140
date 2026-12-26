@@ -14,8 +14,8 @@ The S 600 Coupé introduced Mercedes-Benz’s Electronic Stability Program in 19
 
 ## Installation
 
-1. [Download 900000140.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W140/raw/refs/heads/main/production/900000140.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000140.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W140/raw/refs/heads/main/production/900000140.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000140/workshopconfig.ini`.
 
 ## Vehicles
